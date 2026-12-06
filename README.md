@@ -1,25 +1,19 @@
+# Slavic Pantry
 
-Installation information
-=======
+### Overview
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+Slavic Pantry is a [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) addon that adds various Slavic dishes to Minecraft.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+### Dependencies
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+Slavic Pantry needs a matching version of Farmer's Delight.
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+### Downloads
+Official releases of the mod are available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/slavic-pantry).
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+### License
+All Rights Reserved. See `LICENSE.txt` for details.
+
+### Contributing
+Thanks for visiting! If you'd like to contribute to the mod, like adding translations or fixing bugs,  
+feel free to open a PR about it. Any and all help is appreciated!
