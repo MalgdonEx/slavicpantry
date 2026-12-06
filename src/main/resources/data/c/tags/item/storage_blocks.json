@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "slavicpantry:cucumber_crate",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:radish_crate",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:bell_pepper_crate",
+      "required": false
+    }
+  ]
+}

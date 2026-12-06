@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "slavicpantry:sunday_dinner_block",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:zurek_block",
+      "required": false
+    }
+  ]
+}

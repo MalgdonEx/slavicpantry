@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "slavicpantry:bryndzove_halusky",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:stuffed_pepper",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:kvass",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:kefir_bottle",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:sour_cream",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:cottage_cheese",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:mashed_potatoes",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:cucumber_salad",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:compote",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:okroshka",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:sunday_dinner",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:zurek",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:borscht",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:pickle_brine_bottle",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:rassolnik",
+      "required": false
+    }
+  ]
+}

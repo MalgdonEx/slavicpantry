@@ -1,0 +1,30 @@
+{
+  "parent": "slavicpantry:slavic-pantry",
+  "display": {
+    "icon": {
+      "id": "slavicpantry:cucumber_salad"
+    },
+    "title": {
+      "translate": "advancement.slavicpantry.oh-the-misery.title"
+    },
+    "description": {
+      "translate": "advancement.slavicpantry.oh-the-misery.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_mod_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "slavicpantry:cucumber_salad"
+          }
+        ]
+      }
+    }
+  }
+}

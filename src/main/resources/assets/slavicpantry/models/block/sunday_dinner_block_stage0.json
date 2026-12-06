@@ -1,0 +1,187 @@
+{
+	"format_version": "1.9.0",
+	"parent": "block/block",
+	"textures": {
+		"particle": "slavicpantry:block/cucumber_salad",
+		"cucumber_salad": "slavicpantry:block/cucumber_salad",
+		"mashed_potatoes": "slavicpantry:block/mashed_potatoes",
+		"pork_patty": "slavicpantry:block/pork_patty",
+		"tray": "farmersdelight:block/tray"
+	},
+	"elements": [
+		{
+			"name": "patty",
+			"from": [2, 1, 4],
+			"to": [7, 3, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 1, 3]},
+			"faces": {
+				"north": {"uv": [0, 0, 1, 1], "texture": "#pork_patty"},
+				"east": {"uv": [0, 0, 1, 1], "texture": "#pork_patty"},
+				"south": {"uv": [0, 0, 1, 1], "texture": "#pork_patty"},
+				"west": {"uv": [0, 0, 1, 1], "texture": "#pork_patty"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#pork_patty"}
+			}
+		},
+		{
+			"name": "bottom",
+			"from": [8, 1, 2],
+			"to": [13, 3, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 1, 2]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#cucumber_salad"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#cucumber_salad"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#cucumber_salad"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#cucumber_salad"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#cucumber_salad"}
+			}
+		},
+		{
+			"name": "top",
+			"from": [9, 3, 3],
+			"to": [12, 4, 6],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 3, 2]},
+			"faces": {
+				"north": {"uv": [1, 1, 15, 15], "texture": "#cucumber_salad"},
+				"east": {"uv": [1, 1, 15, 14], "texture": "#cucumber_salad"},
+				"south": {"uv": [1, 1, 15, 15], "texture": "#cucumber_salad"},
+				"west": {"uv": [1, 1, 15, 15], "texture": "#cucumber_salad"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#cucumber_salad"}
+			}
+		},
+		{
+			"name": "base",
+			"from": [1, 0, 1],
+			"to": [15, 1, 15],
+			"faces": {
+				"north": {"uv": [1, 15, 15, 16], "texture": "#tray"},
+				"east": {"uv": [1, 15, 15, 16], "texture": "#tray"},
+				"south": {"uv": [1, 15, 15, 16], "texture": "#tray"},
+				"west": {"uv": [1, 15, 15, 16], "texture": "#tray"},
+				"up": {"uv": [1, 0, 15, 14], "texture": "#tray"},
+				"down": {"uv": [1, 0, 15, 14], "texture": "#tray", "cullface": "down"}
+			}
+		},
+		{
+			"name": "north_edge",
+			"from": [2, 1, 1],
+			"to": [14, 2, 2],
+			"faces": {
+				"north": {"uv": [2, 14, 14, 15], "texture": "#tray"},
+				"south": {"uv": [2, 14, 14, 15], "texture": "#tray"},
+				"up": {"uv": [2, 0, 14, 1], "texture": "#tray"}
+			}
+		},
+		{
+			"name": "south_edge",
+			"from": [2, 1, 14],
+			"to": [14, 2, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 13]},
+			"faces": {
+				"north": {"uv": [2, 14, 14, 15], "texture": "#tray"},
+				"south": {"uv": [2, 14, 14, 15], "texture": "#tray"},
+				"up": {"uv": [2, 0, 14, 1], "texture": "#tray"}
+			}
+		},
+		{
+			"name": "west_edge",
+			"from": [1, 1, 1],
+			"to": [2, 2, 15],
+			"faces": {
+				"north": {"uv": [14, 14, 15, 15], "texture": "#tray"},
+				"east": {"uv": [1, 14, 15, 15], "texture": "#tray"},
+				"south": {"uv": [1, 14, 2, 15], "texture": "#tray"},
+				"west": {"uv": [1, 14, 15, 15], "texture": "#tray"},
+				"up": {"uv": [1, 0, 2, 14], "texture": "#tray"}
+			}
+		},
+		{
+			"name": "east_edge",
+			"from": [14, 1, 1],
+			"to": [15, 2, 15],
+			"faces": {
+				"north": {"uv": [1, 14, 2, 15], "texture": "#tray"},
+				"east": {"uv": [1, 14, 15, 15], "texture": "#tray"},
+				"south": {"uv": [14, 14, 15, 15], "texture": "#tray"},
+				"west": {"uv": [1, 14, 15, 15], "texture": "#tray"},
+				"up": {"uv": [14, 0, 15, 14], "texture": "#tray"}
+			}
+		},
+		{
+			"name": "bottom",
+			"from": [8, 1, 8],
+			"to": [14, 5, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 1, 12]},
+			"faces": {
+				"north": {"uv": [0, 11, 16, 16], "texture": "#mashed_potatoes"},
+				"east": {"uv": [0, 11, 16, 16], "texture": "#mashed_potatoes"},
+				"south": {"uv": [0, 11, 16, 16], "texture": "#mashed_potatoes"},
+				"west": {"uv": [0, 11, 16, 16], "texture": "#mashed_potatoes"},
+				"up": {"uv": [0, 8, 6, 11], "texture": "#mashed_potatoes"}
+			}
+		},
+		{
+			"name": "middle",
+			"from": [10, 5, 10],
+			"to": [13, 7, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [10, 5, 10]},
+			"faces": {
+				"north": {"uv": [0, 5, 16, 9], "texture": "#mashed_potatoes"},
+				"east": {"uv": [0, 5, 16, 9], "texture": "#mashed_potatoes"},
+				"south": {"uv": [0, 5, 16, 9], "texture": "#mashed_potatoes"},
+				"west": {"uv": [0, 5, 16, 9], "texture": "#mashed_potatoes"},
+				"up": {"uv": [14, 0, 16, 2], "texture": "#mashed_potatoes"}
+			}
+		},
+		{
+			"name": "top",
+			"from": [11, 7, 12],
+			"to": [12, 8, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [10, 7, 11]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 4], "texture": "#mashed_potatoes"},
+				"east": {"uv": [0, 0, 16, 4], "texture": "#mashed_potatoes"},
+				"south": {"uv": [0, 0, 16, 4], "texture": "#mashed_potatoes"},
+				"west": {"uv": [0, 0, 16, 4], "texture": "#mashed_potatoes"},
+				"up": {"uv": [0, 0, 16, 4], "texture": "#mashed_potatoes"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "stage0",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "pork_patty",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [0]
+				},
+				{
+					"name": "cucumber_salad",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [1, 2]
+				},
+				{
+					"name": "tray",
+					"origin": [1, 0, 1],
+					"scope": 0,
+					"color": 0,
+					"children": [3, 4, 5, 6, 7]
+				},
+				{
+					"name": "mashed_potatoes",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [8, 9, 10]
+				}
+			]
+		}
+	]
+}

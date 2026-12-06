@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "slavicpantry:pork_patty",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:sausage",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:minced_pork",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:cucumber",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:radish",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:bell_pepper",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:wild_cucumbers",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:wild_radishes",
+      "required": false
+    },
+    {
+      "id": "slavicpantry:wild_bell_pepper",
+      "required": false
+    }
+  ]
+}

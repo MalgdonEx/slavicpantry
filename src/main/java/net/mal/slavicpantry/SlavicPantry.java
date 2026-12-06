@@ -1,7 +1,9 @@
 package net.mal.slavicpantry;
 
+import net.mal.slavicpantry.block.ModBlocks;
 import net.mal.slavicpantry.item.ModCreativeModeTabs;
 import net.mal.slavicpantry.item.ModItems;
+import net.mal.slavicpantry.advancement.ModTriggers;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -55,6 +57,9 @@ public class SlavicPantry
         ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+
+        ModTriggers.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

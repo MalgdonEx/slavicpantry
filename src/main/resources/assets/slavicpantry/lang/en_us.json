@@ -1,11 +1,63 @@
 {
   "item.slavicpantry.cucumber": "Cucumber",
+  "item.slavicpantry.kvass": "Kvass",
+  "item.slavicpantry.kefir_bottle": "Kefir Bottle",
+  "item.slavicpantry.sour_cream": "Sour Cream",
+  "item.slavicpantry.cottage_cheese": "Cottage Cheese",
 
+  "item.slavicpantry.minced_pork": "Minced Pork",
+  "item.slavicpantry.pork_patty": "Pork Patty",
+  "item.slavicpantry.sausage": "Sausage",
 
-  "block.slavicpantry.example_block": "Example Block",
+  "item.slavicpantry.boiled_potato": "Boiled Potato",
+  "item.slavicpantry.mashed_potatoes": "Mashed Potatoes",
+  "item.slavicpantry.cucumber_salad": "Cucumber Salad",
+  "item.slavicpantry.pierogi": "Pierogi",
+  "item.slavicpantry.boiled_egg": "Boiled Egg",
+  "item.slavicpantry.pickle": "Pickle",
+  "item.slavicpantry.sauerkraut": "Sauerkraut",
+  "item.slavicpantry.compote": "Compote",
+  "item.slavicpantry.radish": "Radish",
+  "item.slavicpantry.bell_pepper": "Bell Pepper",
+  "item.slavicpantry.okroshka": "Okroshka",
+  "item.slavicpantry.bryndzove_halusky": "Bryndzove Halusky",
+  "item.slavicpantry.stuffed_pepper": "Stuffed Pepper",
+  "item.slavicpantry.borscht": "Borscht",
+  "item.slavicpantry.pickle_brine_bottle": "Pickle Brine Bottle",
+  "item.slavicpantry.rassolnik": "Rassolnik",
 
+  "block.slavicpantry.sunday_dinner_block": "Sunday Dinner",
+  "item.slavicpantry.sunday_dinner": "Plated Sunday Dinner",
+  "block.slavicpantry.zurek_block": "Zurek Bread Bowl",
+  "item.slavicpantry.zurek": "Zurek",
 
-  "creativetab.slavicpantry.slavic_pantry": "Slavic Pantry"
+  "item.slavicpantry.radish_seeds": "Radish Seeds",
+  "item.slavicpantry.cucumber_seeds": "Cucumber Seeds",
+  "item.slavicpantry.bell_pepper_seeds": "Bell Pepper Seeds",
+
+  "block.slavicpantry.radish_crate": "Radish Crate",
+  "block.slavicpantry.cucumber_crate": "Cucumber Crate",
+  "block.slavicpantry.bell_pepper_crate": "Bell Pepper Crate",
+
+  "block.slavicpantry.radish_crop": "Radishes",
+  "block.slavicpantry.cucumber_crop": "Cucumber Vine",
+  "block.slavicpantry.budding_cucumber_crop": "Budding Cucumber Vine",
+  "block.slavicpantry.bell_pepper_crop": "Bell Peppers",
+
+  "block.slavicpantry.wild_radishes": "Wild Radish",
+  "block.slavicpantry.wild_cucumbers": "Wild Cucumber",
+  "block.slavicpantry.wild_bell_peppers": "Wild Bell Pepper",
+
+  "tag.item.slavicpantry.mashed_potatoes_dairy": "Mashed Potatoes Dairy",
+
+  "creativetab.slavicpantry.slavic_pantry": "Slavic Pantry",
+
+  "advancement.slavicpantry.scaredy_cat.title": "Scaredy-cat!",
+  "advancement.slavicpantry.scaredy_cat.description": "Scare a cat using a Cucumber.",
+  "advancement.slavicpantry.slavic-pantry.title": "Slavic Pantry",
+  "advancement.slavicpantry.slavic-pantry.description": "Welcome to Slavic Pantry.",
+  "advancement.slavicpantry.oh-the-misery.title": "Oh, the misery...",
+  "advancement.slavicpantry.oh-the-misery.description": "Craft a Cucumber Salad."
 
 
 }

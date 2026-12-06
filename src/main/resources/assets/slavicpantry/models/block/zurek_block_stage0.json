@@ -1,0 +1,55 @@
+{
+	"format_version": "1.9.0",
+	"parent": "block/block",
+	"textures": {
+		"zurek_top": "slavicpantry:block/zurek_top",
+		"particle": "slavicpantry:block/bread_bowl",
+		"bread_bowl": "slavicpantry:block/bread_bowl"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [2, 0, 2],
+			"to": [14, 6, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 0, 3]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#bread_bowl"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#bread_bowl"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#bread_bowl"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#bread_bowl"},
+				"up": {"uv": [4, 0, 12, 1], "texture": "#bread_bowl"},
+				"down": {"uv": [4, 4, 12, 9], "texture": "#bread_bowl", "cullface": "down"}
+			}
+		},
+		{
+			"name": "top",
+			"from": [3, 6, 3],
+			"to": [13, 7, 13],
+			"rotation": {"angle": 0, "axis": "x", "origin": [3, 5, 3]},
+			"faces": {
+				"north": {"uv": [5, 0, 10, 0.5], "texture": "#bread_bowl"},
+				"east": {"uv": [5, 0, 10, 0.5], "texture": "#bread_bowl"},
+				"south": {"uv": [5, 0, 10, 0.5], "texture": "#bread_bowl"},
+				"west": {"uv": [5, 0, 10, 0.5], "texture": "#bread_bowl"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#zurek_top"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "stage0",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "bowl",
+					"origin": [8, 8, 8],
+					"scope": 0,
+					"color": 0,
+					"children": [0, 1]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,65 @@
+{
+  "display": {
+    "icon": {
+      "id": "slavicpantry:pierogi"
+    },
+    "title": {
+      "translate": "advancement.slavicpantry.slavic-pantry.title"
+    },
+    "description": {
+      "translate": "advancement.slavicpantry.slavic-pantry.description"
+    },
+    "frame": "task",
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_mod_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "slavicpantry:cucumber",
+              "slavicpantry:kvass",
+              "slavicpantry:kefir_bottle",
+              "slavicpantry:kefir_bucket",
+              "slavicpantry:sour_cream",
+              "slavicpantry:cottage_cheese",
+              "slavicpantry:minced_pork",
+              "slavicpantry:pork_patty",
+              "slavicpantry:sausage",
+              "slavicpantry:boiled_potato",
+              "slavicpantry:mashed_potatoes",
+              "slavicpantry:cucumber_salad",
+              "slavicpantry:pierogi",
+              "slavicpantry:boiled_egg",
+              "slavicpantry:pickle",
+              "slavicpantry:sauerkraut",
+              "slavicpantry:compote",
+              "slavicpantry:radish",
+              "slavicpantry:bell_pepper",
+              "slavicpantry:okroshka",
+              "slavicpantry:bryndzove_halusky",
+              "slavicpantry:stuffed_pepper",
+              "slavicpantry:borscht",
+              "slavicpantry:pickle_brine_bottle",
+              "slavicpantry:sunday_dinner_block",
+              "slavicpantry:sunday_dinner",
+              "slavicpantry:zurek_block",
+              "slavicpantry:zurek",
+              "slavicpantry:radish_seeds",
+              "slavicpantry:cucumber_seeds",
+              "slavicpantry:bell_pepper_seeds",
+              "slavicpantry:radish_crate",
+              "slavicpantry:cucumber_crate",
+              "slavicpantry:bell_pepper_crate"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

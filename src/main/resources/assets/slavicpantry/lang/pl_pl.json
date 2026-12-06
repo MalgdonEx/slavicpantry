@@ -1,11 +1,63 @@
 {
   "item.slavicpantry.cucumber": "Ogórek",
+  "item.slavicpantry.kvass": "Kwas chlebowy",
+  "item.slavicpantry.kefir_bottle": "Butelka kefiru",
+  "item.slavicpantry.sour_cream": "Kwaśna śmietana",
+  "item.slavicpantry.cottage_cheese": "Serek wiejski",
 
+  "item.slavicpantry.minced_pork": "Mielona wieprzowina",
+  "item.slavicpantry.pork_patty": "Kotlet schabowy",
+  "item.slavicpantry.sausage": "Kiełbasa",
 
-  "block.slavicpantry.example_block": "Example Block",
+  "item.slavicpantry.boiled_potato": "Gotowany ziemniak",
+  "item.slavicpantry.mashed_potatoes": "Tłuczone ziemniaki",
+  "item.slavicpantry.cucumber_salad": "Mizeria",
+  "item.slavicpantry.pierogi": "Pierogi",
+  "item.slavicpantry.boiled_egg": "Gotowane jajko",
+  "item.slavicpantry.pickle": "Ogórek kiszony",
+  "item.slavicpantry.sauerkraut": "Kiszona kapusta",
+  "item.slavicpantry.compote": "Kompot",
+  "item.slavicpantry.radish": "Rzodkiewka",
+  "item.slavicpantry.bell_pepper": "Papryka",
+  "item.slavicpantry.okroshka": "Okroszka",
+  "item.slavicpantry.bryndzove_halusky": "Bryndzowe haluski",
+  "item.slavicpantry.stuffed_pepper": "Nadziewana papryka",
+  "item.slavicpantry.borscht": "Barszcz",
+  "item.slavicpantry.pickle_brine_bottle": "Butelka wody ogórkowej",
+  "item.slavicpantry.rassolnik": "Razsolnik",
 
+  "block.slavicpantry.sunday_dinner_block": "Niedzielny obiad",
+  "item.slavicpantry.sunday_dinner": "Talerz niedzielnego obiadu",
+  "block.slavicpantry.zurek_block": "Żurek w misce chlebowej",
+  "item.slavicpantry.zurek": "Żurek",
 
-  "creativetab.slavicpantry.slavic_pantry": "Slavic Pantry"
+  "item.slavicpantry.radish_seeds": "Nasiona rzodkiewki",
+  "item.slavicpantry.cucumber_seeds": "Nasiona ogórka",
+  "item.slavicpantry.bell_pepper_seeds": "Nasiona papryki",
+
+  "block.slavicpantry.radish_crate": "Skrzynka rzodkiewek",
+  "block.slavicpantry.cucumber_crate": "Skrzynka ogórków",
+  "block.slavicpantry.bell_pepper_crate": "Skrzynka papryki",
+
+  "block.slavicpantry.radish_crop": "Rzodkiewki",
+  "block.slavicpantry.cucumber_crop": "Pnącze ogórka",
+  "block.slavicpantry.budding_cucumber_crop": "Kiełkujące pnącze ogórka",
+  "block.slavicpantry.bell_pepper_crop": "Papryki",
+
+  "block.slavicpantry.wild_radishes": "Dzika rzodkiewka",
+  "block.slavicpantry.wild_cucumbers": "Dziki ogórek",
+  "block.slavicpantry.wild_bell_peppers": "Dzika papryka",
+
+  "tag.item.slavicpantry.mashed_potatoes_dairy": "Tłuczone ziemniaki - nabiał",
+
+  "creativetab.slavicpantry.slavic_pantry": "Slavic Pantry",
+
+  "advancement.slavicpantry.scaredy_cat.title": "Strach ma wielkie oczy!",
+  "advancement.slavicpantry.scaredy_cat.description": "Przestrasz kota ogórkiem.",
+  "advancement.slavicpantry.slavic-pantry.title": "Slavic Pantry",
+  "advancement.slavicpantry.slavic-pantry.description": "Witaj w Slavic Pantry.",
+  "advancement.slavicpantry.oh-the-misery.title": "Mizernie...",
+  "advancement.slavicpantry.oh-the-misery.description": "Zrób mizerię."
 
 
 }
