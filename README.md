@@ -12,7 +12,7 @@ Slavic Pantry needs a matching version of Farmer's Delight.
 Official releases of the mod are available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/slavic-pantry).
 
 ### License
-All Rights Reserved. See `LICENSE.txt` for details.
+MIT (Code) / All Rights Reserved (Assets). See `LICENSE.txt` for details.
 
 ### Contributing
 Thanks for visiting! If you'd like to contribute to the mod, like adding translations or fixing bugs,  
