@@ -1,7 +1,7 @@
 # Slavic Pantry
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/slavic-pantry">
-  <img src="http://cf.way2muchnoise.eu/full_398521_downloads.svg" alt="Curseforge Downloads">
+  <img src="http://cf.way2muchnoise.eu/full_1834808_downloads.svg" alt="Curseforge Downloads">
 </a>
 
 ### Overview
