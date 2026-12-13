@@ -17,22 +17,49 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 public class Config {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
 
-    public static final ModConfigSpec.BooleanValue LOG_DIRT_BLOCK = BUILDER
-            .comment("Whether to log the dirt block on common setup")
-            .define("logDirtBlock", true);
+    public static final ModConfigSpec.BooleanValue ARE_CATS_SCARED;
+    public static final ModConfigSpec.BooleanValue ENABLE_FARMER_SLAVIC_TRADES;
+    public static final ModConfigSpec.BooleanValue ENABLE_WANDERING_TRADER_SLAVIC_TRADES;
 
-    public static final ModConfigSpec.IntValue MAGIC_NUMBER = BUILDER
-            .comment("A magic number")
-            .defineInRange("magicNumber", 42, 0, Integer.MAX_VALUE);
+    static {
+        BUILDER.comment("General settings").push("general");
 
-    public static final ModConfigSpec.ConfigValue<String> MAGIC_NUMBER_INTRODUCTION = BUILDER
-            .comment("What you want the introduction message to be for the magic number")
-            .define("magicNumberIntroduction", "The magic number is... ");
+        ARE_CATS_SCARED = BUILDER
+                .comment("Enables or disables cats being afraid of cucumbers")
+                .define("areCatsScared", true);
+
+
+        BUILDER.pop();
+
+
+        BUILDER.comment("Villagers and villages").push("villagers and villages");
+
+        ENABLE_FARMER_SLAVIC_TRADES = BUILDER
+                .comment("If enabled, Novice and Apprentice Farmer villagers will have a chance to buy crops from Slavic Pantry.")
+                .define("enableFarmerSlavicTrades", true);
+
+        ENABLE_WANDERING_TRADER_SLAVIC_TRADES = BUILDER
+                .comment("If enabled, the Wandering Trader will have a chance to sell seeds and plantables from Slavic Pantry.")
+                .define("enableWanderingTraderSlavicTrades", true);
+
+
+        BUILDER.pop();
+    }
+
+
+
+    //public static final ModConfigSpec.IntValue MAGIC_NUMBER = BUILDER
+    //        .comment("A magic number")
+    //        .defineInRange("magicNumber", 42, 0, Integer.MAX_VALUE);
+
+    //public static final ModConfigSpec.ConfigValue<String> MAGIC_NUMBER_INTRODUCTION = BUILDER
+    //        .comment("What you want the introduction message to be for the magic number")
+    //        .define("magicNumberIntroduction", "The magic number is... ");
 
     // a list of strings that are treated as resource locations for items
-    public static final ModConfigSpec.ConfigValue<List<? extends String>> ITEM_STRINGS = BUILDER
-            .comment("A list of items to log on common setup.")
-            .defineListAllowEmpty("items", List.of("minecraft:iron_ingot"), () -> "", Config::validateItemName);
+    //public static final ModConfigSpec.ConfigValue<List<? extends String>> ITEM_STRINGS = BUILDER
+    //        .comment("A list of items to log on common setup.")
+    //        .defineListAllowEmpty("items", List.of("minecraft:iron_ingot"), () -> "", Config::validateItemName);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

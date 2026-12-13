@@ -53,6 +53,15 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_bell_pepper", has(ModItems.BELL_PEPPER))
                 .save(recipeOutput);
 
+        //WALL RUGS
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RED_WALL_RUG.get(), 3)
+                .pattern("   ")
+                .pattern("R  ")
+                .pattern("R  ")
+                .define('R', Items.RED_WOOL)
+                .unlockedBy("has_red_wool", has(Items.RED_WOOL))
+                .save(recipeOutput);
+
         //SHAPELESS CRAFTING
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.CUCUMBER.get(), 9)
                 .requires(ModBlocks.CUCUMBER_CRATE)

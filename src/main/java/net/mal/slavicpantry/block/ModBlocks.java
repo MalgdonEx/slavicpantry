@@ -1,10 +1,7 @@
 package net.mal.slavicpantry.block;
 
 import net.mal.slavicpantry.SlavicPantry;
-import net.mal.slavicpantry.block.custom.BellPepperCropBlock;
-import net.mal.slavicpantry.block.custom.BuddingCucumberCropBlock;
-import net.mal.slavicpantry.block.custom.CucumberCropBlock;
-import net.mal.slavicpantry.block.custom.RadishCropBlock;
+import net.mal.slavicpantry.block.custom.*;
 import net.mal.slavicpantry.item.ModItems;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
@@ -45,6 +42,7 @@ public class ModBlocks
             ));
 
 
+
     //FEAST BLOCKS
     public static final DeferredBlock<Block> SUNDAY_DINNER_BLOCK = BLOCKS.register("sunday_dinner_block",
             () -> new FeastBlock(
@@ -68,6 +66,7 @@ public class ModBlocks
                     true
             ));
 
+
     //CROP BLOCKS
     public static final DeferredBlock<Block> RADISH_CROP = BLOCKS.register("radish_crop",
             () -> new RadishCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT)));
@@ -81,6 +80,7 @@ public class ModBlocks
     public static final DeferredBlock<Block> BUDDING_CUCUMBER_CROP = BLOCKS.register("budding_cucumber_crop",
             () -> new BuddingCucumberCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT)));
 
+
     //WILD CROP BLOCK
     public static final DeferredBlock<Block> WILD_CUCUMBERS = registerBlock("wild_cucumbers",
             () -> new WildCropBlock(MobEffects.MOVEMENT_SPEED, 6, Block.Properties.ofFullCopy(Blocks.TALL_GRASS)));
@@ -90,6 +90,11 @@ public class ModBlocks
 
     public static final DeferredBlock<Block> WILD_BELL_PEPPERS = registerBlock("wild_bell_peppers",
             () -> new WildCropBlock(MobEffects.REGENERATION, 6, Block.Properties.ofFullCopy(Blocks.TALL_GRASS)));
+
+
+    //WALL RUG BLOCKS
+    public static final DeferredBlock<Block> RED_WALL_RUG = registerBlock("red_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block)

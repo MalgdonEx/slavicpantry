@@ -1,9 +1,5 @@
 {
-  "replace": false,
   "values": [
-    {
-      "id": "slavicpantry:cucumber",
-      "required": false
-    }
+      "slavicpantry:cucumber"
   ]
 }

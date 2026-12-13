@@ -54,6 +54,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.BELL_PEPPER_SEEDS.get());
 
 
+        flatBlockItem(ModBlocks.RED_WALL_RUG);
 
         flatBlockItem(ModBlocks.WILD_CUCUMBERS);
         flatBlockItem(ModBlocks.WILD_RADISHES);

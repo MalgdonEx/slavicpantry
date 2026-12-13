@@ -6,12 +6,15 @@ import net.mal.slavicpantry.block.custom.BellPepperCropBlock;
 import net.mal.slavicpantry.block.custom.BuddingCucumberCropBlock;
 import net.mal.slavicpantry.block.custom.CucumberCropBlock;
 import net.mal.slavicpantry.block.custom.RadishCropBlock;
+import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.CropBlock;
+import net.minecraft.world.level.block.FaceAttachedHorizontalDirectionalBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.AttachFace;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
@@ -51,6 +54,9 @@ public class ModBlockStateProvider extends BlockStateProvider {
         wildCropBlock(ModBlocks.WILD_CUCUMBERS.get());
         wildCropBlock(ModBlocks.WILD_RADISHES.get());
         wildCropBlock(ModBlocks.WILD_BELL_PEPPERS.get());
+
+        //WALL RUGS
+        wallRugBlock(ModBlocks.RED_WALL_RUG, "red_wall_rug", "red_wall_rug");
     }
 
     private void wildCropBlock(Block block) {
@@ -74,30 +80,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
                     new ConfiguredModel(models().cross(stageName, texture).renderType("cutout"))
             };
         });
-    }
-
-    private ConfiguredModel[] states(BlockState state, IntegerProperty ageProperty, String modelName, String textureName) {
-        int age = state.getValue(ageProperty);
-        String stageName = modelName + age;
-        ResourceLocation texture = ResourceLocation.fromNamespaceAndPath(
-                SlavicPantry.MOD_ID,
-                "block/" + textureName + age
-        );
-
-        return new ConfiguredModel[]{
-                new ConfiguredModel(models().crop(stageName, texture).renderType("cutout"))
-        };
-    }
-
-
-    private String blockName(Block block) {
-        return BuiltInRegistries.BLOCK.getKey(block).getPath();
-    }
-
-    private ModelFile existingModel(String path) {
-        return models().getExistingFile(
-                ResourceLocation.fromNamespaceAndPath(SlavicPantry.MOD_ID, "block/" + path)
-        );
     }
 
     private void crateWithItem(DeferredBlock<?> deferredBlock, String side, String bottom, String top) {
@@ -134,5 +116,59 @@ public class ModBlockStateProvider extends BlockStateProvider {
                     .rotationY(((int) state.getValue(FeastBlock.FACING).toYRot() + DEFAULT_ANGLE_OFFSET) % 360)
                     .build();
         });
+    }
+
+    private void wallRugBlock(DeferredBlock<?> deferredBlock, String modelName, String textureName) {
+        Block block = deferredBlock.get();
+        String name = deferredBlock.getId().getPath();
+
+        ModelFile model = models().withExistingParent(name, modLoc("block/wall_rug_base"))
+                .texture("rug", modLoc("block/" + textureName))
+                .renderType("cutout");
+
+        getVariantBuilder(block).forAllStates(state -> {
+            AttachFace face = state.getValue(FaceAttachedHorizontalDirectionalBlock.FACE);
+            Direction facing = state.getValue(FaceAttachedHorizontalDirectionalBlock.FACING);
+
+            int rotX = switch (face) {
+                case WALL -> 0;
+                case FLOOR -> 270;
+                case CEILING -> 90;
+            };
+
+            int rotY = ((int) facing.toYRot() + 180) % 360;
+
+            return ConfiguredModel.builder()
+                    .modelFile(model)
+                    .rotationX(rotX)
+                    .rotationY(rotY)
+                    .build();
+        });
+    }
+
+
+
+    private ConfiguredModel[] states(BlockState state, IntegerProperty ageProperty, String modelName, String textureName) {
+        int age = state.getValue(ageProperty);
+        String stageName = modelName + age;
+        ResourceLocation texture = ResourceLocation.fromNamespaceAndPath(
+                SlavicPantry.MOD_ID,
+                "block/" + textureName + age
+        );
+
+        return new ConfiguredModel[]{
+                new ConfiguredModel(models().crop(stageName, texture).renderType("cutout"))
+        };
+    }
+
+
+    private String blockName(Block block) {
+        return BuiltInRegistries.BLOCK.getKey(block).getPath();
+    }
+
+    private ModelFile existingModel(String path) {
+        return models().getExistingFile(
+                ResourceLocation.fromNamespaceAndPath(SlavicPantry.MOD_ID, "block/" + path)
+        );
     }
 }

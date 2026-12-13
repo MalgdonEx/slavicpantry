@@ -1,6 +1,7 @@
 package net.mal.slavicpantry.datagen;
 
 import net.mal.slavicpantry.block.ModBlocks;
+import net.mal.slavicpantry.block.custom.BellPepperCropBlock;
 import net.mal.slavicpantry.block.custom.CucumberCropBlock;
 import net.mal.slavicpantry.block.custom.RadishCropBlock;
 import net.mal.slavicpantry.item.ModItems;
@@ -38,6 +39,9 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.BELL_PEPPER_CRATE.get());
 
 
+        dropSelf(ModBlocks.RED_WALL_RUG.get());
+
+
         add(ModBlocks.SUNDAY_DINNER_BLOCK.get(),
                 block -> createSingleItemTable(Items.BOWL));
 
@@ -47,7 +51,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         //CROPS
         addCropDrops(ModBlocks.RADISH_CROP.get(), ModItems.RADISH.get(), ModItems.RADISH_SEEDS.get(), RadishCropBlock.AGE, 3);
         addCropDrops(ModBlocks.CUCUMBER_CROP.get(), ModItems.CUCUMBER.get(), ModItems.CUCUMBER_SEEDS.get(), CucumberCropBlock.AGE, 3);
-        addCropDrops(ModBlocks.BELL_PEPPER_CROP.get(), ModItems.BELL_PEPPER.get(), ModItems.BELL_PEPPER_SEEDS.get(), CucumberCropBlock.AGE, 3);
+        addCropDrops(ModBlocks.BELL_PEPPER_CROP.get(), ModItems.BELL_PEPPER.get(), ModItems.BELL_PEPPER_SEEDS.get(), BellPepperCropBlock.AGE, 3);
 
         add(ModBlocks.BUDDING_CUCUMBER_CROP.get(),
                 block -> applyExplosionDecay(block, createSingleItemTable(ModItems.CUCUMBER_SEEDS.get())));
@@ -66,11 +70,6 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 createShearsDispatchTable(block, applyExplosionDecay(block,
                         LootItem.lootTableItem(ModItems.BELL_PEPPER_SEEDS.get()))));
 
-
-
-
-        //add(ModBlocks.BISMUTH_DEEPSLATE_ORE.get(),
-        //        block -> createMultipleOreDrops(ModBlocks.BISMUTH_DEEPSLATE_ORE.get(), ModItems.RAW_BISMUTH.get(), 2, 5));
 
     }
 

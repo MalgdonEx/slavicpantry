@@ -1,17 +1,7 @@
 {
-  "replace": false,
   "values": [
-    {
-      "id": "slavicpantry:pork_patty",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:sausage",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:bell_pepper",
-      "required": false
-    }
+      "slavicpantry:pork_patty",
+      "slavicpantry:sausage",
+      "slavicpantry:bell_pepper"
   ]
 }

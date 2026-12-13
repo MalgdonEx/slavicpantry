@@ -1,13 +1,6 @@
 {
-  "replace": false,
   "values": [
-    {
-      "id": "slavicpantry:cucumber",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:radish",
-      "required": false
-    }
+      "slavicpantry:cucumber",
+      "slavicpantry:radish"
   ]
 }

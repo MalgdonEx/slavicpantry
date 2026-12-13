@@ -29,6 +29,8 @@ public class ModCreativeModeTabs
                         output.accept(ModBlocks.RADISH_CRATE);
                         output.accept(ModBlocks.BELL_PEPPER_CRATE);
 
+                        output.accept(ModBlocks.RED_WALL_RUG);
+
                         output.accept(ModItems.CUCUMBER);
                         output.accept(ModItems.RADISH);
                         output.accept(ModItems.BELL_PEPPER);

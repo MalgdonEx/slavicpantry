@@ -1,9 +1,5 @@
 {
-  "replace": false,
   "values": [
-    {
-      "id": "slavicpantry:minced_pork",
-      "required": false
-    }
+      "slavicpantry:minced_pork"
   ]
 }

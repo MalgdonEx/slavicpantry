@@ -21,10 +21,6 @@ public class ModItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-        tag(ModTags.Items.MASHED_POTATOES_DAIRY)
-                .add(ModItems.KEFIR_BOTTLE.get())
-                .add(Items.MILK_BUCKET)
-                .add(vectorwing.farmersdelight.common.registry.ModItems.MILK_BOTTLE.get());
 
     }
 }

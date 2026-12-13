@@ -1,109 +1,30 @@
 {
-  "replace": false,
   "values": [
-    {
-      "id": "slavicpantry:cucumber",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:radish",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:bell_pepper",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:bryndzove_halusky",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:kvass",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:kefir_bottle",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:sour_cream",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:cottage_cheese",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:minced_pork",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:pork_patty",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:sausage",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:boiled_potato",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:mashed_potatoes",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:cucumber_salad",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:pierogi",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:boiled_egg",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:pickle",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:compote",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:okroshka",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:sunday_dinner",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:zurek",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:sauerkraut",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:borscht",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:stuffed_pepper",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:pickle_brine_bottle",
-      "required": false
-    },
-    {
-      "id": "slavicpantry:rassolnik",
-      "required": false
-    }
+      "slavicpantry:cucumber",
+      "slavicpantry:radish",
+      "slavicpantry:bell_pepper",
+      "slavicpantry:bryndzove_halusky",
+      "slavicpantry:kvass",
+      "slavicpantry:kefir_bottle",
+      "slavicpantry:sour_cream",
+      "slavicpantry:cottage_cheese",
+      "slavicpantry:minced_pork",
+      "slavicpantry:pork_patty",
+      "slavicpantry:sausage",
+      "slavicpantry:boiled_potato",
+      "slavicpantry:mashed_potatoes",
+      "slavicpantry:cucumber_salad",
+      "slavicpantry:pierogi",
+      "slavicpantry:boiled_egg",
+      "slavicpantry:pickle",
+      "slavicpantry:compote",
+      "slavicpantry:okroshka",
+      "slavicpantry:sunday_dinner",
+      "slavicpantry:zurek",
+      "slavicpantry:sauerkraut",
+      "slavicpantry:borscht",
+      "slavicpantry:stuffed_pepper",
+      "slavicpantry:pickle_brine_bottle",
+      "slavicpantry:rassolnik"
   ]
 }

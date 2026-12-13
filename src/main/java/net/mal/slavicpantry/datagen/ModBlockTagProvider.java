@@ -26,9 +26,5 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.SUNDAY_DINNER_BLOCK.get())
                 .add(ModBlocks.ZUREK_BLOCK.get());
 
-
-        //tag(BlockTags.NEEDS_STONE_TOOL)
-        //        .add(ModBlocks.BISMUTH_DEEPSLATE_ORE.get());
-
     }
 }

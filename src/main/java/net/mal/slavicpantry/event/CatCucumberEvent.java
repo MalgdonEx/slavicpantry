@@ -1,6 +1,7 @@
 package net.mal.slavicpantry.event;
 
 import net.mal.slavicpantry.advancement.ModTriggers;
+import net.mal.slavicpantry.Config;
 import net.minecraft.server.level.ServerPlayer;
 import net.mal.slavicpantry.SlavicPantry;
 import net.mal.slavicpantry.item.ModItems;
@@ -16,17 +17,23 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.tick.EntityTickEvent;
 
+
 import java.util.Comparator;
 import java.util.List;
 
 @EventBusSubscriber(modid = SlavicPantry.MOD_ID)
-public class CatCucumberEvent {
+public class CatCucumberEvent
+{
 
     private static final double DETECT_RADIUS = 2.5;
     private static final int COOLDOWN_TICKS = 120;
 
     @SubscribeEvent
     public static void onEntityTick(EntityTickEvent.Post event) {
+        if (!Config.ARE_CATS_SCARED.get()) {
+            return;
+        }
+
         if (!(event.getEntity() instanceof Cat cat)) {
             return;
         }
