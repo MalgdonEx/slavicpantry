@@ -29,7 +29,22 @@ public class ModCreativeModeTabs
                         output.accept(ModBlocks.RADISH_CRATE);
                         output.accept(ModBlocks.BELL_PEPPER_CRATE);
 
+                        output.accept(ModBlocks.WHITE_WALL_RUG);
+                        output.accept(ModBlocks.LIGHT_GRAY_WALL_RUG);
+                        output.accept(ModBlocks.GRAY_WALL_RUG);
+                        output.accept(ModBlocks.BLACK_WALL_RUG);
+                        output.accept(ModBlocks.BROWN_WALL_RUG);
                         output.accept(ModBlocks.RED_WALL_RUG);
+                        output.accept(ModBlocks.ORANGE_WALL_RUG);
+                        output.accept(ModBlocks.YELLOW_WALL_RUG);
+                        output.accept(ModBlocks.LIME_WALL_RUG);
+                        output.accept(ModBlocks.GREEN_WALL_RUG);
+                        output.accept(ModBlocks.CYAN_WALL_RUG);
+                        output.accept(ModBlocks.LIGHT_BLUE_WALL_RUG);
+                        output.accept(ModBlocks.BLUE_WALL_RUG);
+                        output.accept(ModBlocks.PURPLE_WALL_RUG);
+                        output.accept(ModBlocks.MAGENTA_WALL_RUG);
+                        output.accept(ModBlocks.PINK_WALL_RUG);
 
                         output.accept(ModItems.CUCUMBER);
                         output.accept(ModItems.RADISH);

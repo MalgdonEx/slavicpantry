@@ -48,7 +48,22 @@
   "block.slavicpantry.wild_cucumbers": "Dziki ogórek",
   "block.slavicpantry.wild_bell_peppers": "Dzika papryka",
 
-  "block.slavicpantry.red_wall_rug": "Czerwony dywan ścienny",
+  "block.slavicpantry.white_wall_rug": "Biały dywań ścienny",
+  "block.slavicpantry.light_gray_wall_rug": "Jasnoszary dywań ścienny",
+  "block.slavicpantry.gray_wall_rug": "Szary dywań ścienny",
+  "block.slavicpantry.black_wall_rug": "Czarny dywań ścienny",
+  "block.slavicpantry.brown_wall_rug": "Brązowy dywań ścienny",
+  "block.slavicpantry.red_wall_rug": "Czerwony dywań ścienny",
+  "block.slavicpantry.orange_wall_rug": "Pomarańczowy dywań ścienny",
+  "block.slavicpantry.yellow_wall_rug": "Żółty dywań ścienny",
+  "block.slavicpantry.lime_wall_rug": "Jasnozielony dywań ścienny",
+  "block.slavicpantry.green_wall_rug": "Zielony dywań ścienny",
+  "block.slavicpantry.cyan_wall_rug": "Błękitny dywań ścienny",
+  "block.slavicpantry.light_blue_wall_rug": "Jasnoniebieski dywań ścienny",
+  "block.slavicpantry.blue_wall_rug": "Niebieski dywań ścienny",
+  "block.slavicpantry.purple_wall_rug": "Fioletowy dywań ścienny",
+  "block.slavicpantry.magenta_wall_rug": "Purpurowy dywań ścienny",
+  "block.slavicpantry.pink_wall_rug": "Różowy dywań ścienny",
 
   "tag.item.slavicpantry.mashed_potatoes_dairy": "Tłuczone ziemniaki - nabiał",
 
@@ -59,7 +74,13 @@
   "advancement.slavicpantry.slavic-pantry.title": "Slavic Pantry",
   "advancement.slavicpantry.slavic-pantry.description": "Witaj w Slavic Pantry.",
   "advancement.slavicpantry.oh-the-misery.title": "Mizernie...",
-  "advancement.slavicpantry.oh-the-misery.description": "Zrób mizerię."
+  "advancement.slavicpantry.oh-the-misery.description": "Zrób mizerię.",
+  "advancement.slavicpantry.one-drink-to-cure-them-all.title": "Jeden, by wszystkich uzdrowić.",
+  "advancement.slavicpantry.one-drink-to-cure-them-all.description": "Zrób słoik ogórków kiszonych i zbierz pozostałą solankę.",
+  "advancement.slavicpantry.the-essentials.title": "Podstawy",
+  "advancement.slavicpantry.the-essentials.description": "Wśród traw kryją się warzywa pełniące bazę pod wiele słowiańskich potraw.",
+  "advancement.slavicpantry.panacea.title": "Panaceum",
+  "advancement.slavicpantry.panacea.description": "Doprawdy, najlepsze lekarstwo ludowe. Ulecz 8 negatywnych efektów wodą po kiszeniu ogórków."
 
 
 }

@@ -1,0 +1,37 @@
+{
+  "parent": "slavicpantry:slavic-pantry",
+  "display": {
+    "icon": {
+      "id": "slavicpantry:radish"
+    },
+    "title": {
+      "translate": "advancement.slavicpantry.the-essentials.title"
+    },
+    "description": {
+      "translate": "advancement.slavicpantry.the-essentials.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_mod_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "slavicpantry:cucumber_seeds",
+              "slavicpantry:bell_pepper_seeds",
+              "slavicpantry:radish_seeds",
+
+              "slavicpantry:cucumber",
+              "slavicpantry:bell_pepper",
+              "slavicpantry:radish"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

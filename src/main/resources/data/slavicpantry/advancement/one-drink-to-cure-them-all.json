@@ -1,0 +1,29 @@
+{
+  "parent": "slavicpantry:slavic-pantry",
+  "display": {
+    "icon": {
+      "id": "slavicpantry:pickle_brine_bottle"
+    },
+    "title": {
+      "translate": "advancement.slavicpantry.one-drink-to-cure-them-all.title"
+    },
+    "description": {
+      "translate": "advancement.slavicpantry.one-drink-to-cure-them-all.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_mod_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "slavicpantry:pickle_brine_bottle"
+          }
+        ]
+      }
+    }
+  }
+}

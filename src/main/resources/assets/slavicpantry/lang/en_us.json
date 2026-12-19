@@ -48,7 +48,22 @@
   "block.slavicpantry.wild_cucumbers": "Wild Cucumber",
   "block.slavicpantry.wild_bell_peppers": "Wild Bell Pepper",
 
+  "block.slavicpantry.white_wall_rug": "White Wall Rug",
+  "block.slavicpantry.light_gray_wall_rug": "Light Gray Wall Rug",
+  "block.slavicpantry.gray_wall_rug": "Gray Wall Rug",
+  "block.slavicpantry.black_wall_rug": "Black Wall Rug",
+  "block.slavicpantry.brown_wall_rug": "Brown Wall Rug",
   "block.slavicpantry.red_wall_rug": "Red Wall Rug",
+  "block.slavicpantry.orange_wall_rug": "Orange Wall Rug",
+  "block.slavicpantry.yellow_wall_rug": "Yellow Wall Rug",
+  "block.slavicpantry.lime_wall_rug": "Lime Wall Rug",
+  "block.slavicpantry.green_wall_rug": "Green Wall Rug",
+  "block.slavicpantry.cyan_wall_rug": "Cyan Wall Rug",
+  "block.slavicpantry.light_blue_wall_rug": "Light Blue Wall Rug",
+  "block.slavicpantry.blue_wall_rug": "Blue Wall Rug",
+  "block.slavicpantry.purple_wall_rug": "Purple Wall Rug",
+  "block.slavicpantry.magenta_wall_rug": "Magenta Wall Rug",
+  "block.slavicpantry.pink_wall_rug": "Pink Wall Rug",
 
   "tag.item.slavicpantry.mashed_potatoes_dairy": "Mashed Potatoes Dairy",
 
@@ -59,7 +74,13 @@
   "advancement.slavicpantry.slavic-pantry.title": "Slavic Pantry",
   "advancement.slavicpantry.slavic-pantry.description": "Welcome to Slavic Pantry.",
   "advancement.slavicpantry.oh-the-misery.title": "Oh, the misery...",
-  "advancement.slavicpantry.oh-the-misery.description": "Craft a Cucumber Salad."
+  "advancement.slavicpantry.oh-the-misery.description": "Craft a Cucumber Salad.",
+  "advancement.slavicpantry.one-drink-to-cure-them-all.title": "One drink to Cure them all",
+  "advancement.slavicpantry.one-drink-to-cure-them-all.description": "Make a jar of Pickles and collect the brine.",
+  "advancement.slavicpantry.the-essentials.title": "The Essentials",
+  "advancement.slavicpantry.the-essentials.description": "Among the grasses hide crops essential to many Slavic dishes.",
+  "advancement.slavicpantry.panacea.title": "Panacea",
+  "advancement.slavicpantry.panacea.description": "Truly the best of folk remedies. Clear 8 or more negative effects with Pickle Brine."
 
 
 }

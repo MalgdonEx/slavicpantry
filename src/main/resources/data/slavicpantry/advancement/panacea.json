@@ -1,0 +1,22 @@
+{
+  "parent": "slavicpantry:one-drink-to-cure-them-all",
+  "display": {
+    "icon": {
+      "id": "slavicpantry:pickle_brine_bottle"
+    },
+    "title": {
+      "translate": "advancement.slavicpantry.panacea.title"
+    },
+    "description": {
+      "translate": "advancement.slavicpantry.panacea.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "scared_cat": {
+      "trigger": "slavicpantry:brine_effects_cleared"
+    }
+  }
+}

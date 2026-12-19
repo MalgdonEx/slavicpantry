@@ -93,8 +93,39 @@ public class ModBlocks
 
 
     //WALL RUG BLOCKS
+    public static final DeferredBlock<Block> WHITE_WALL_RUG = registerBlock("white_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> LIGHT_GRAY_WALL_RUG = registerBlock("light_gray_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> GRAY_WALL_RUG = registerBlock("gray_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> BLACK_WALL_RUG = registerBlock("black_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> BROWN_WALL_RUG = registerBlock("brown_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
     public static final DeferredBlock<Block> RED_WALL_RUG = registerBlock("red_wall_rug",
             () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> ORANGE_WALL_RUG = registerBlock("orange_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> YELLOW_WALL_RUG = registerBlock("yellow_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> LIME_WALL_RUG = registerBlock("lime_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> GREEN_WALL_RUG = registerBlock("green_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> CYAN_WALL_RUG = registerBlock("cyan_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> LIGHT_BLUE_WALL_RUG = registerBlock("light_blue_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> BLUE_WALL_RUG = registerBlock("blue_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> PURPLE_WALL_RUG = registerBlock("purple_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> MAGENTA_WALL_RUG = registerBlock("magenta_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+    public static final DeferredBlock<Block> PINK_WALL_RUG = registerBlock("pink_wall_rug",
+            () -> new WallRugBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET)));
+
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block)

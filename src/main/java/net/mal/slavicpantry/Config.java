@@ -18,28 +18,33 @@ public class Config {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
 
     public static final ModConfigSpec.BooleanValue ARE_CATS_SCARED;
+    public static final ModConfigSpec.DoubleValue CAT_JUMP_HEIGHT;
     public static final ModConfigSpec.BooleanValue ENABLE_FARMER_SLAVIC_TRADES;
     public static final ModConfigSpec.BooleanValue ENABLE_WANDERING_TRADER_SLAVIC_TRADES;
 
     static {
-        BUILDER.comment("General settings").push("general");
+        BUILDER.push("general");
 
         ARE_CATS_SCARED = BUILDER
                 .comment("Enables or disables cats being afraid of cucumbers")
                 .define("areCatsScared", true);
 
+        CAT_JUMP_HEIGHT = BUILDER
+                .comment("Handles how high a cat will jump when scared. Default = 0.52 Max = 5")
+                .defineInRange("catJumpHeight", 0.52, 0.0, 5.0);
+
 
         BUILDER.pop();
 
 
-        BUILDER.comment("Villagers and villages").push("villagers and villages");
+        BUILDER.push("villagers");
 
         ENABLE_FARMER_SLAVIC_TRADES = BUILDER
                 .comment("If enabled, Novice and Apprentice Farmer villagers will have a chance to buy crops from Slavic Pantry.")
                 .define("enableFarmerSlavicTrades", true);
 
         ENABLE_WANDERING_TRADER_SLAVIC_TRADES = BUILDER
-                .comment("If enabled, the Wandering Trader will have a chance to sell seeds and plantables from Slavic Pantry.")
+                .comment("If enabled, the Wandering Trader will have a chance to sell seeds from Slavic Pantry.")
                 .define("enableWanderingTraderSlavicTrades", true);
 
 

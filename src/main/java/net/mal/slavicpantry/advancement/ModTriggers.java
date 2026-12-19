@@ -16,6 +16,9 @@ public class ModTriggers {
     public static final Supplier<ScaredCatTrigger> SCARED_CAT =
             TRIGGER_TYPES.register("scared_cat", ScaredCatTrigger::new);
 
+    public static final Supplier<BrineEffectsClearedTrigger> BRINE_EFFECTS_CLEARED =
+            TRIGGER_TYPES.register("brine_effects_cleared", BrineEffectsClearedTrigger::new);
+
     public static void register(IEventBus modEventBus) {
         TRIGGER_TYPES.register(modEventBus);
     }

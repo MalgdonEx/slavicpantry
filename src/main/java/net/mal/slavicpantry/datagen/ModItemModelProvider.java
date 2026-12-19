@@ -36,7 +36,6 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.COMPOTE.get());
         basicItem(ModItems.RADISH.get());
         basicItem(ModItems.OKROSHKA.get());
-        basicItem(ModItems.ZUREK.get());
         basicItem(ModItems.BRYNDZOVE_HALUSKY.get());
         basicItem(ModItems.STUFFED_PEPPER.get());
         basicItem(ModItems.BORSCHT.get());
@@ -53,17 +52,38 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.CUCUMBER_SEEDS.get());
         basicItem(ModItems.BELL_PEPPER_SEEDS.get());
 
-
-        flatBlockItem(ModBlocks.RED_WALL_RUG);
-
         flatBlockItem(ModBlocks.WILD_CUCUMBERS);
         flatBlockItem(ModBlocks.WILD_RADISHES);
         flatBlockItem(ModBlocks.WILD_BELL_PEPPERS);
+
+        flatWallRugBlockItem(ModBlocks.WHITE_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.LIGHT_GRAY_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.GRAY_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.BLACK_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.BROWN_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.RED_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.ORANGE_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.YELLOW_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.LIME_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.GREEN_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.CYAN_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.LIGHT_BLUE_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.BLUE_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.PURPLE_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.MAGENTA_WALL_RUG);
+        flatWallRugBlockItem(ModBlocks.PINK_WALL_RUG);
+
     }
 
     private void flatBlockItem(DeferredBlock<Block> block) {
         String name = block.getId().getPath();
         withExistingParent(name, "item/generated")
                 .texture("layer0", ResourceLocation.fromNamespaceAndPath(SlavicPantry.MOD_ID, "block/" + name));
+    }
+
+    private void flatWallRugBlockItem(DeferredBlock<Block> block) {
+        String name = block.getId().getPath();
+        withExistingParent(name, "item/generated")
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(SlavicPantry.MOD_ID, "block/wall_rugs/" + name));
     }
 }

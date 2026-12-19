@@ -8,6 +8,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.*;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.ItemLike;
@@ -17,6 +18,12 @@ import vectorwing.farmersdelight.client.recipebook.CookingPotRecipeBookTab;
 import vectorwing.farmersdelight.common.tag.CommonTags;
 import vectorwing.farmersdelight.data.builder.CookingPotRecipeBuilder;
 import vectorwing.farmersdelight.data.builder.CuttingBoardRecipeBuilder;
+
+//USUNĄĆ W RAZIE CO
+import net.minecraft.world.item.DyeColor;
+import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.registries.DeferredBlock;
+import java.util.Map;
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
@@ -51,15 +58,6 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .pattern("BBB")
                 .define('B', ModItems.BELL_PEPPER.get())
                 .unlockedBy("has_bell_pepper", has(ModItems.BELL_PEPPER))
-                .save(recipeOutput);
-
-        //WALL RUGS
-        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RED_WALL_RUG.get(), 3)
-                .pattern("   ")
-                .pattern("R  ")
-                .pattern("R  ")
-                .define('R', Items.RED_WOOL)
-                .unlockedBy("has_red_wool", has(Items.RED_WOOL))
                 .save(recipeOutput);
 
         //SHAPELESS CRAFTING
@@ -224,6 +222,27 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_bacon", has(vectorwing.farmersdelight.common.registry.ModItems.BACON.get()))
                 .save(recipeOutput, ResourceLocation.fromNamespaceAndPath(SlavicPantry.MOD_ID, "minced_pork"));
 
+        //WALL RUG CRAFTING
+        Map<DyeColor, DeferredBlock<Block>> wallRugs = Map.ofEntries(
+                Map.entry(DyeColor.WHITE, ModBlocks.WHITE_WALL_RUG),
+                Map.entry(DyeColor.LIGHT_GRAY, ModBlocks.LIGHT_GRAY_WALL_RUG),
+                Map.entry(DyeColor.GRAY, ModBlocks.GRAY_WALL_RUG),
+                Map.entry(DyeColor.BLACK, ModBlocks.BLACK_WALL_RUG),
+                Map.entry(DyeColor.BROWN, ModBlocks.BROWN_WALL_RUG),
+                Map.entry(DyeColor.RED, ModBlocks.RED_WALL_RUG),
+                Map.entry(DyeColor.ORANGE, ModBlocks.ORANGE_WALL_RUG),
+                Map.entry(DyeColor.YELLOW, ModBlocks.YELLOW_WALL_RUG),
+                Map.entry(DyeColor.LIME, ModBlocks.LIME_WALL_RUG),
+                Map.entry(DyeColor.GREEN, ModBlocks.GREEN_WALL_RUG),
+                Map.entry(DyeColor.CYAN, ModBlocks.CYAN_WALL_RUG),
+                Map.entry(DyeColor.LIGHT_BLUE, ModBlocks.LIGHT_BLUE_WALL_RUG),
+                Map.entry(DyeColor.BLUE, ModBlocks.BLUE_WALL_RUG),
+                Map.entry(DyeColor.PURPLE, ModBlocks.PURPLE_WALL_RUG),
+                Map.entry(DyeColor.MAGENTA, ModBlocks.MAGENTA_WALL_RUG),
+                Map.entry(DyeColor.PINK, ModBlocks.PINK_WALL_RUG)
+        );
+        wallRugs.forEach((color, block) -> wallRugRecipe(recipeOutput, color, block));
+
 
         //PLACEHOLDERY DO WYJEBANIA GDY ZROBIE BECZKE DO PRZETWARZANIA I SŁOIKI
         CookingPotRecipeBuilder.cookingPotRecipe(ModItems.KVASS.get(), 1, 200, 0.35f, Items.GLASS_BOTTLE)
@@ -269,7 +288,35 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
 
     }
 
+    private void wallRugRecipe(RecipeOutput recipeOutput, DyeColor color, DeferredBlock<Block> wallRug) {
+        Item wool = switch (color) {
+            case WHITE -> Items.WHITE_WOOL;
+            case ORANGE -> Items.ORANGE_WOOL;
+            case MAGENTA -> Items.MAGENTA_WOOL;
+            case LIGHT_BLUE -> Items.LIGHT_BLUE_WOOL;
+            case YELLOW -> Items.YELLOW_WOOL;
+            case LIME -> Items.LIME_WOOL;
+            case PINK -> Items.PINK_WOOL;
+            case GRAY -> Items.GRAY_WOOL;
+            case LIGHT_GRAY -> Items.LIGHT_GRAY_WOOL;
+            case CYAN -> Items.CYAN_WOOL;
+            case PURPLE -> Items.PURPLE_WOOL;
+            case BLUE -> Items.BLUE_WOOL;
+            case BROWN -> Items.BROWN_WOOL;
+            case GREEN -> Items.GREEN_WOOL;
+            case RED -> Items.RED_WOOL;
+            case BLACK -> Items.BLACK_WOOL;
+        };
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.BUILDING_BLOCKS, wallRug.get(), 3)
+                .pattern("   ")
+                .pattern("R  ")
+                .pattern("R  ")
+                .define('R', wool)
+                .group("wall_rugs")
+                .unlockedBy("has_" + color.getName() + "_wool", has(wool))
+                .save(recipeOutput);
+    }
 
     protected static void smelting(RecipeOutput recipeOutput, List<ItemLike> ingredients, RecipeCategory category,
                                    ItemLike result, float experience, int cookingTime, String group) {
@@ -288,6 +335,8 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         cooking(recipeOutput, RecipeSerializer.SMOKING_RECIPE, SmokingRecipe::new, ingredients, category,
                 result, experience, cookingTime, group, "_from_smoking");
     }
+
+
 
     protected static <T extends AbstractCookingRecipe> void cooking(RecipeOutput recipeOutput, RecipeSerializer<T> serializer,
                                                                     AbstractCookingRecipe.Factory<T> factory,

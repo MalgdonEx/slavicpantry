@@ -48,15 +48,37 @@
   "block.slavicpantry.wild_cucumbers": "Free Sneks",
   "block.slavicpantry.wild_bell_peppers": "Free Red Crunchies",
 
+  "block.slavicpantry.white_wall_rug": "White Babushka Wall Blankie",
+  "block.slavicpantry.light_gray_wall_rug": "Lite Gray Babushka Wall Blankie",
+  "block.slavicpantry.gray_wall_rug": "Gray Babushka Wall Blankie",
+  "block.slavicpantry.black_wall_rug": "Void Babushka Wall Blankie",
+  "block.slavicpantry.brown_wall_rug": "Dirt Babushka Wall Blankie",
+  "block.slavicpantry.red_wall_rug": "Red Babushka Wall Blankie",
+  "block.slavicpantry.orange_wall_rug": "Oranj Babushka Wall Blankie",
+  "block.slavicpantry.yellow_wall_rug": "Yelow Babushka Wall Blankie",
+  "block.slavicpantry.lime_wall_rug": "Lime Babushka Wall Blankie",
+  "block.slavicpantry.green_wall_rug": "Gween Babushka Wall Blankie",
+  "block.slavicpantry.cyan_wall_rug": "Cyan Babushka Wall Blankie",
+  "block.slavicpantry.light_blue_wall_rug": "Lite Bloo Babushka Wall Blankie",
+  "block.slavicpantry.blue_wall_rug": "Bloo Babushka Wall Blankie",
+  "block.slavicpantry.purple_wall_rug": "Puwple Babushka Wall Blankie",
+  "block.slavicpantry.magenta_wall_rug": "Magenta Babushka Wall Blankie",
+  "block.slavicpantry.pink_wall_rug": "Pink Babushka Wall Blankie",
+
   "tag.item.slavicpantry.mashed_potatoes_dairy": "Squashed Potat Milky",
 
   "creativetab.slavicpantry.slavic_pantry": "Babushka Hoard",
 
   "advancement.slavicpantry.scaredy_cat.title": "SNEK!",
-  "advancement.slavicpantry.scaredy_cat.description": "Scaw a kitteh wiz a Snek.",
+  "advancement.slavicpantry.scaredy_cat.description": "Scaw a kitteh with a Snek.",
   "advancement.slavicpantry.slavic-pantry.title": "Babushka Hoard",
   "advancement.slavicpantry.slavic-pantry.description": "Hewwo! Wewcome to Babushka Hoard.",
   "advancement.slavicpantry.oh-the-misery.title": "...Everybody wants to be my enemeh...",
-  "advancement.slavicpantry.oh-the-misery.description": "Triumph over the evil SNEK!"
-
+  "advancement.slavicpantry.oh-the-misery.description": "Triumph over the evil SNEK!",
+  "advancement.slavicpantry.one-drink-to-cure-them-all.title": "One sippy to Cew dem all",
+  "advancement.slavicpantry.one-drink-to-cure-them-all.description": "Maek a jar of Sour Sneks an steal da juiz.",
+  "advancement.slavicpantry.the-essentials.title": "Da Esentials",
+  "advancement.slavicpantry.the-essentials.description": "In da gwass hides yummy vegies for Babushka.",
+  "advancement.slavicpantry.panacea.title": "Magic Juiz",
+  "advancement.slavicpantry.panacea.description": "Twuly da best old kitteh remedy. Claen 8 or mor bad feelingz with da Snek juiz."
 }

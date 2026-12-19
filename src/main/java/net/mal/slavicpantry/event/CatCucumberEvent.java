@@ -143,7 +143,7 @@ public class CatCucumberEvent
         cat.hasImpulse = true;
         cat.setDeltaMovement(
                 flatAway.x * 0.45,
-                0.52,
+                Config.CAT_JUMP_HEIGHT.get(),
                 flatAway.z * 0.45
         );
 

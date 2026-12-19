@@ -11,6 +11,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
@@ -25,6 +26,7 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePrope
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
+import java.util.Map;
 import java.util.Set;
 
 public class ModBlockLootTableProvider extends BlockLootSubProvider {
@@ -38,8 +40,22 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.RADISH_CRATE.get());
         dropSelf(ModBlocks.BELL_PEPPER_CRATE.get());
 
-
+        dropSelf(ModBlocks.WHITE_WALL_RUG.get());
+        dropSelf(ModBlocks.LIGHT_GRAY_WALL_RUG.get());
+        dropSelf(ModBlocks.GRAY_WALL_RUG.get());
+        dropSelf(ModBlocks.BLACK_WALL_RUG.get());
+        dropSelf(ModBlocks.BROWN_WALL_RUG.get());
         dropSelf(ModBlocks.RED_WALL_RUG.get());
+        dropSelf(ModBlocks.ORANGE_WALL_RUG.get());
+        dropSelf(ModBlocks.YELLOW_WALL_RUG.get());
+        dropSelf(ModBlocks.LIME_WALL_RUG.get());
+        dropSelf(ModBlocks.GREEN_WALL_RUG.get());
+        dropSelf(ModBlocks.CYAN_WALL_RUG.get());
+        dropSelf(ModBlocks.LIGHT_BLUE_WALL_RUG.get());
+        dropSelf(ModBlocks.BLUE_WALL_RUG.get());
+        dropSelf(ModBlocks.PURPLE_WALL_RUG.get());
+        dropSelf(ModBlocks.MAGENTA_WALL_RUG.get());
+        dropSelf(ModBlocks.PINK_WALL_RUG.get());
 
 
         add(ModBlocks.SUNDAY_DINNER_BLOCK.get(),

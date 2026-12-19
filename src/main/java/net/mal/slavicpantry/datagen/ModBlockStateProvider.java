@@ -56,7 +56,22 @@ public class ModBlockStateProvider extends BlockStateProvider {
         wildCropBlock(ModBlocks.WILD_BELL_PEPPERS.get());
 
         //WALL RUGS
+        wallRugBlock(ModBlocks.WHITE_WALL_RUG, "white_wall_rug", "white_wall_rug");
+        wallRugBlock(ModBlocks.LIGHT_GRAY_WALL_RUG, "light_gray_wall_rug", "light_gray_wall_rug");
+        wallRugBlock(ModBlocks.GRAY_WALL_RUG, "gray_wall_rug", "gray_wall_rug");
+        wallRugBlock(ModBlocks.BLACK_WALL_RUG, "black_wall_rug", "black_wall_rug");
+        wallRugBlock(ModBlocks.BROWN_WALL_RUG, "brown_wall_rug", "brown_wall_rug");
         wallRugBlock(ModBlocks.RED_WALL_RUG, "red_wall_rug", "red_wall_rug");
+        wallRugBlock(ModBlocks.ORANGE_WALL_RUG, "orange_wall_rug", "orange_wall_rug");
+        wallRugBlock(ModBlocks.YELLOW_WALL_RUG, "yellow_wall_rug", "yellow_wall_rug");
+        wallRugBlock(ModBlocks.LIME_WALL_RUG, "lime_wall_rug", "lime_wall_rug");
+        wallRugBlock(ModBlocks.GREEN_WALL_RUG, "green_wall_rug", "green_wall_rug");
+        wallRugBlock(ModBlocks.CYAN_WALL_RUG, "cyan_wall_rug", "cyan_wall_rug");
+        wallRugBlock(ModBlocks.LIGHT_BLUE_WALL_RUG, "light_blue_wall_rug", "light_blue_wall_rug");
+        wallRugBlock(ModBlocks.BLUE_WALL_RUG, "blue_wall_rug", "blue_wall_rug");
+        wallRugBlock(ModBlocks.PURPLE_WALL_RUG, "purple_wall_rug", "purple_wall_rug");
+        wallRugBlock(ModBlocks.MAGENTA_WALL_RUG, "magenta_wall_rug", "magenta_wall_rug");
+        wallRugBlock(ModBlocks.PINK_WALL_RUG, "pink_wall_rug", "pink_wall_rug");
     }
 
     private void wildCropBlock(Block block) {
@@ -123,7 +138,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
         String name = deferredBlock.getId().getPath();
 
         ModelFile model = models().withExistingParent(name, modLoc("block/wall_rug_base"))
-                .texture("rug", modLoc("block/" + textureName))
+                .texture("rug", modLoc("block/wall_rugs/" + textureName))
                 .renderType("cutout");
 
         getVariantBuilder(block).forAllStates(state -> {
